@@ -1,7 +1,7 @@
 ---
 title: WTFPL+
 author: Copyright © 2025 Norbert Heimsath 
-date: Version 1.0.0 – August 2025
+date: Version 1.1.0 – August 2026
 license: (https://github.com/NorHei/WTFPL_Plus)
 ---
 
@@ -13,7 +13,7 @@ license: (https://github.com/NorHei/WTFPL_Plus)
 
 
 
-**Version 1.0.0 – August 2025  ●  Copyright © 2025 Norbert Heimsath  ●  Licensed under: WTFPL+**
+**Version 1.1.0 – August 2026  ●  Copyright © 2025 Norbert Heimsath  ●  Licensed under: WTFPL+**
 
 <div style="page-break-after: always; break-after: page;"></div>
 
@@ -50,7 +50,7 @@ The WTFPL+ closes this gap by adding a clear **"use at your own risk"** statemen
 ```text
                               WTFPL+
           DO WHAT THE FUCK YOU WANT TO PUBLIC LICENSE PLUS
-                     Version 1, August 2025
+                     Version 1.1, August 2026
 
 Copyright (C) 2025 [Your Name or Organization]
 
@@ -63,6 +63,14 @@ as the name is changed.
 
    0. You just DO WHAT THE FUCK YOU WANT TO!
 
+   1. This explicitly includes feeding it to a robot: training,
+      fine-tuning, or otherwise stuffing it into an AI model of any
+      kind. We already said "anything."
+
+   2. EXCEPT: before doing whatever the fuck you want to, you must
+      read this entire license aloud, at 3:00 AM local time. No one
+      is checking. Do it anyway.
+
                            DISCLAIMER
 This software is provided "AS IS", without warranty of any kind,
 express or implied, including but not limited to the warranties of
@@ -71,6 +79,12 @@ In no event shall the authors be liable for any claim, damages or
 other liability, whether in an action of contract, tort or otherwise,
 arising from, out of or in connection with the software or the use or
 other dealings in the software.
+
+                      ADDENDUM ON WARRANTY
+Notwithstanding the above — which remains the actual, operative
+disclaimer — this software is additionally backed by the full faith
+and credit of absolutely nothing, redeemable at any financial
+institution willing to accept vibes as legal tender.
 
 So in short:
                       DO WHATEVER YOU WANT,
